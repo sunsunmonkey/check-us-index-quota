@@ -4,7 +4,7 @@
 
 ## 快速开始
 
-初始使用记得在 check-nasdaq-quota/data/purchases.json 里填写你的定投基金 或者直接让 ai 填写
+初始使用记得在 data/purchases.json 里填写你的定投基金 或者直接让 ai 填写
 
 然后你就可以设置定时任务让 ai 帮你检查了
 
